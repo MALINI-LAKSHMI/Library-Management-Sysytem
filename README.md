@@ -17,19 +17,30 @@ Java Beans for data transfer
 
 
 Technologies Used
+
 Java (Servlets & JDBC)
+
 Oracle Database
+
 HTML
+
 Apache Tomcat Server
+
 Eclipse IDE
+
 Project Modules
 
 
 Packages
+
 com.wipro.book.bean – Contains BookBean and AuthorBean
+
 com.wipro.book.dao – Handles database operations
+
 com.wipro.book.service – Business logic
+
 com.wipro.book.servlets – Web controllers
+
 com.wipro.book.util – Database connection utility
 
 
